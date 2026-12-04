@@ -4,15 +4,18 @@
 
 [bold]Employer:[/bold] [signature]
 [bold]Employment Office:[/bold]
+[check] Frontier Outpost
+[check] NFSD Outpost
+[check] Medical Dispatch
+[check] Eddison Power Plant
 
-
-[bold]Pay Standards:[/bold]
-[bullet/] Standard: 15k
-[bullet/] Special: 20k
-[bullet/] Command: 25k
+[bold]Pay Standard:[/bold]
+[bullet/] Standard: 10k
+[bullet/] Special: 15k
+[bullet/] Command: 20k
 
 [bold]Name & Title:[/bold] [signature]
-[bold]Hourly Wage:[/bold] 25k
+[bold]Hourly Wage:[/bold] 20k
 [bold]Arrival/Departure:[/bold] [form]
 [bold]Pay History (Pay Hour, Amount Paid):[/bold]
 [bullet/] [form]
