@@ -9,9 +9,10 @@
 [check] Medical Dispatch
 [check] Eddison Power Plant
 
-[bold]Name & Current Title:[/bold] [signature]
-[bold]Hourly Wage:[/bold]
-[bold]Start Time:[/bold]
+[bold]Name:[/bold] [signature]
+[bold]New Job Title[/bold]: [form]
+[bold]Hourly Wage:[/bold] [form[
+[bold]Start Time:[/bold] [form]
 [bold]Position Responsibilities:[/bold]
 [bullet/] Follow all REASONABLE and LEGAL orders given by your employer.
 [bullet/] Follow Space Law and NanoTrasen procedures.
