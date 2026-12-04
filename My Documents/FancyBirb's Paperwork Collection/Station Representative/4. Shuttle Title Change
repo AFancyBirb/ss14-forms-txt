@@ -3,9 +3,9 @@
 [head=1]Shuttle Title Change[/head][/color]
 
 [bold]Name of Captain:[/bold] [signature]
-[bold]Old Ship Title:[/bold] [fill]
-[bold]New Ship Title:[/bold] [fill]
-[bold]Shift Time:[/bold] [fill]
+[bold]Old Ship Title:[/bold] [form]
+[bold]New Ship Title:[/bold] [form]
+[bold]Shift Time:[/bold] [form]
 
 [bold]Most Common Reasons for Denial:[/bold]
     [bullet/] Inappropriate/Offensive
@@ -21,11 +21,9 @@ The Station Representative reserves the right to deny any ship title that might 
 [head=3]Official Use Only[/head][/color]
 
 [bold]Reviewing Command Member:[/bold] [signature]
-[bold]Time of Reviewal:[/bold] [fill]
-[check] [bold]Title Change Denied (If Applicable, Justification Below)[/bold]
-╔═══════════════════════════════╗
-
-╚═══════════════════════════════╝
+[bold]Time of Reviewal:[/bold] [form]
+[check] [bold]Title Change Denied[/bold]
+[bold]Justification, if Denied.[/bold] [form]
 
 [color=DarkGreen]‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾[/color]
 
