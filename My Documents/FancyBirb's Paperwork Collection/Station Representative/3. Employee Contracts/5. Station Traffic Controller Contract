@@ -2,11 +2,12 @@
 ‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾
 [head=1]Employment Contract[/head][/color]
 
-[bold]Employer:[/bold]
+[bold]Employer:[/bold] [signature]
 [bold]Employment Office:[/bold]
-    \[X] Station Representative - Frontier Outpost
-    \[  ] Sheriff - NFSD Outpost
-    \[  ] Director of Care - Medical Dispatch
+[check] Frontier Outpost
+[check] NFSD Outpost
+[check] Medical Dispatch
+[check] Eddison Power Plant
 
 [bold]Name:[/bold]
 [bold]Position Title:[/bold] Station Traffic Controller
