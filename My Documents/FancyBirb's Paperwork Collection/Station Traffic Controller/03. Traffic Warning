@@ -5,9 +5,10 @@
 [bold]Vessel IFF:[/bold] [form]
 [bold]Shift Time:[/bold] [form]
 [bold]Infraction:[/bold]
-[check] Improper Docking Procedure
 [check] Dock Loitering
 [check] Reckless Operation
+[check] Unauthorized Docking Maneuver
+[check] Failure to Broadcast IFF
 
 This is a warning from the Station Traffic Controller that you have violated traffic regulations written into Space Law by NanoTrasen. Per NanoTrasen protocol, further infractions could result in charges being pressed against your Captain under Space Law. Punishments may include fines, brig time, or the forceful removal of your vessel from FO.
 
