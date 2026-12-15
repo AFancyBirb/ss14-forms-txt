@@ -2,12 +2,15 @@
 ‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾
 [head=1]Traffic Log[/head][/color]
 
-Filed By: Ein Stampsya, Station Traffic Controller
+Filed By: [signature]
 
 Shift Time
-[bold]From:[/bold] 05:15
+[bold]From:[/bold] [form]
 [bold]To:[/bold] [form]
 
+[color=#CC6633]‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾
+
+[head=2]Frontier Outpost[/head][/color]
 [bold]IFF, Dock, Arrival, Departure[/bold]
 [bullet] [form], [form]
 [bullet] [form], [form]
@@ -24,6 +27,26 @@ Shift Time
 [bullet] [form], [form]
 [bullet] [form], [form]
 [bullet] [form], [form]
+[bullet] [form], [form]
+[bullet] [form], [form]
+[bullet] [form], [form]
+[bullet] [form], [form]
+[bullet] [form], [form]
+[bullet] [form], [form]
+[bullet] [form], [form]
+[bullet] [form], [form]
+[bullet] [form], [form]
+[bullet] [form], [form]
+[bullet] [form], [form]
+[bullet] [form], [form]
+[bullet] [form], [form]
+[bullet] [form], [form]
+[bullet] [form], [form]
+
+[color=#CC6633]‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾
+
+[head=2]Trade Mall[/head][/color]
+[bold]IFF, Dock, Arrival, Departure[/bold]
 [bullet] [form], [form]
 [bullet] [form], [form]
 [bullet] [form], [form]
@@ -57,5 +80,5 @@ Shift Time
 
 [color=#CC6633]‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾[/color]
 
-[color=Gray]This form documents the traffic around Frontier Outpost at the stated time.[/color]
+[color=Gray]This form documents the traffic around regulated stations at the stated times.[/color]
  
